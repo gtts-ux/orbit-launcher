@@ -7,7 +7,7 @@ A free game launcher for games made by people like you. Anyone with an account c
 **[Download the latest version](https://github.com/gtts-ux/orbit-launcher/releases/latest)**
 
 - **Windows:** `Orbit-Launcher-Setup-<version>.exe`
-- **Mac:** `Orbit-Launcher-<version>-arm64.dmg` (Apple silicon) or `Orbit-Launcher-<version>.dmg` (Intel)
+- **Mac:** `Orbit-Launcher-<version>-arm64.dmg` (Apple silicon, M1 and newer) or `Orbit-Launcher-<version>-x64.dmg` (Intel)
 
 ### First start
 
