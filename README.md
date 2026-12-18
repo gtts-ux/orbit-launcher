@@ -16,7 +16,7 @@ A free game launcher for games made by people like you. Anyone with an account c
 
 ### Updates
 
-Orbit checks for new versions when it starts. When one is out, an **Update** button appears at the top of the window. On Windows one click installs it; on Mac it opens this page.
+Orbit checks for new versions when it starts. When one is out, an **Update** button appears at the top of the window. One click downloads it, replaces the old version and reopens Orbit, and you stay signed in. On a Mac, keep Orbit in your Applications folder for this to work.
 
 ### When the Orbit server is off
 
